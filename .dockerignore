@@ -1,0 +1,71 @@
+# Build context optimization for Docker images
+# Excludes files not needed during image builds
+
+# --- PYTHON VIRTUAL ENVIRONMENTS ---
+.venv/
+venv/
+ENV/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+
+# --- FRONTEND BUILD ---
+web-ui/node_modules/
+web-ui/dist/
+web-ui/build/
+
+# --- DEVELOPMENT & IDE FILES ---
+.vscode/
+.idea/
+.git/
+.gitignore
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.log
+logs.txt
+
+# --- GIT & VERSION CONTROL ---
+.git/
+.gitignore
+.github/
+
+# --- DOCUMENTATION ---
+README.md
+*.md
+docs/
+LICENSE
+CHANGELOG.md
+
+# --- TESTING & CI ---
+.pytest_cache/
+.coverage
+.tox/
+.github/workflows/
+
+# --- DATA & MODELS (large files) ---
+data/
+models/
+*.csv
+*.json
+*.parquet
+*.pkl
+*.pickle
+*.h5
+*.pt
+*.pth
+
+# --- DOCKER/COMPOSE OVERRIDES ---
+docker-compose.override.yml
+.dockerignore
+Dockerfile.*
+
+# --- MISC ---
+.env
+.env.local
+fix_db.py
+schema.sql

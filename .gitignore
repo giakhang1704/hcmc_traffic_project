@@ -1,0 +1,144 @@
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# --- PYTHON VIRTUAL ENVIRONMENTS ---
+.venv/
+venv/
+ENV/
+env/
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+
+# --- PYTHON BUILD/DISTRIBUTION ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+PIPFILE.lock
+
+# --- JUPYTER & NOTEBOOKS ---
+.ipynb_checkpoints/
+*.ipynb
+
+# --- FRONTEND BUILD ---
+web-ui/node_modules/
+web-ui/dist/
+web-ui/build/
+web-ui/.parcel-cache/
+web-ui/.next/
+web-ui/out/
+
+# --- RUNTIME LOGS/ARTIFACTS ---
+*.log
+*.log.*
+logs.txt
+*.pid
+*.seed
+
+# --- DATA FILES (Do not commit large datasets) ---
+data/
+logs/
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.webp
+*.json
+*.csv
+*.parquet
+*.pkl
+*.pickle
+*.h5
+*.pt
+*.pth
+*.pb
+*.onnx
+
+# --- MODEL ARTIFACTS ---
+models/
+*.model
+*.weights
+checkpoints/
+*.ckpt
+
+# --- DOCKER & VOLUMES ---
+postgres_data/
+kafka_data/
+mongo_data/
+redis_data/
+.docker/
+docker-compose.override.yml
+
+# --- DATABASE ---
+*.db
+*.sqlite
+*.sqlite3
+
+# --- IDE & EDITORS ---
+.vscode/
+.vscode-server/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# --- OS FILES ---
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+desktop.ini
+
+# --- CACHE ---
+.cache/
+*.cache
+.pytest_cache/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.ruff_cache/
+
+# --- TESTING ---
+.coverage
+.coverage.*
+.tox/
+.hypothesis/
+
+# --- IDE TEMPORARY FILES ---
+*.bak
+*.tmp
+*.temp
+
+# --- GRAFANA/PROMETHEUS DATA ---
+grafana/provisioning/dashboards/*.json
+prometheus/data/
